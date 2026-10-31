@@ -39,7 +39,7 @@ class QuickAIToolsRow extends StatelessWidget {
       ),
       _ToolItem(
         title: 'Translate',
-        subtitle: '50+ languages',
+        subtitle: '20+ languages',
         icon: Icons.g_translate_rounded,
         gradient: const LinearGradient(colors: [Color(0xFF06B6D4), Color(0xFF0E7490)]),
         onTap: onTranslateTap,
